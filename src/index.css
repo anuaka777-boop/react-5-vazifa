@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e8f1fb 0%, #f4f8fd 100%);
+  padding: 20px;
+}
+
+/* Asosiy kartochka (birinchi div) */
+#root > div {
+  width: 100%;
+  min-width: 480px;
+  max-width: 540px;
+  background-color: #eef5fc;
+  border: 2px solid #cbdcf0;
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(24, 58, 99, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Input maydoni */
+input[type="text"] {
+  flex: 1;
+  height: 48px;
+  padding: 0 16px;
+  font-size: 16px;
+  color: #1f2937;
+  background-color: #f8fbff;
+  border: 1.5px solid #c7d9ee;
+  border-radius: 12px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #162a42;
+  box-shadow: 0 0 0 3px rgba(22, 42, 66, 0.1);
+}
+
+/* "addStudent" tugmasi */
+#root > div > button {
+  height: 48px;
+  padding: 0 20px;
+  background-color: #15283e;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#root > div > button:hover {
+  background-color: #1e3754;
+}
+
+#root > div > button:active {
+  transform: scale(0.98);
+}
+
+/* Har bir student qatori */
+#root > div > div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1.5px solid #d4e2f2;
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+
+/* Student ismi */
+#root > div > div h2 {
+  font-size: 17px;
+  font-weight: 500;
+  color: #1b2430;
+}
+
+/* Har bir qatordagi "delet" tugmasi */
+#root > div > div button {
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1b2430;
+  background-color: #eef5fc;
+  border: 1.5px solid #c6daf0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#root > div > div button:hover {
+  background-color: #dcebfa;
+  border-color: #a9c7e8;
+}
